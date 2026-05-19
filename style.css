@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./images/fonnts.com-Gilroy-Light.ttf");
+}
+body {
+  background-color: #f9f9f9 !important;
+}
+nav {
+  font-family: "Gilroy" !important;
+  font-weight: 800 !important;
+  width: 100% !important;
+  height: 10vh !important;
+  background-color: white !important;
+  align-items: center !important;
+}
+.com {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: 800 !important;
+}
+
+nav button {
+  border: none !important;
+  outline: none !important;
+  padding: 10px !important;
+}
+
+.navbar-toggler {
+  border: none;
+}
+.bg-hero {
+  background-color: #f9f9f9;
+}
+.hero-btn {
+  width: 200px !important;
+  background-color: black !important;
+}
+.bg-form {
+  width: 100%;
+  background-color: #75bf7a;
+  padding: 25px 20px;
+  border-radius: 10px;
+}
+
+.bg-form p {
+  font-size: 20px;
+}
+
+.custom-input {
+  max-width: 280px;
+  height: 50px;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 15px;
+}
+
+.custom-btn {
+  height: 50px;
+  padding: 0 25px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.color {
+  color: #75bf7a;
+}
+
+.gola {
+  width: 350px;
+  height: 350px;
+  background-color: #75bf7a;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.gola img {
+  width: 250px;
+  max-width: 100%;
+}
+
+.feature-box {
+  margin-bottom: 50px;
+}
+
+.feature-box img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.feature-box h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.feature-box p {
+  color: #777;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.card-1 {
+  width: 80% !important;
+  background-color: white;
+  height: 45vh;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .gola {
+    width: 250px;
+    height: 250px;
+    margin: 40px auto;
+  }
+
+  .gola img {
+    width: 180px;
+  }
+
+  .feature-box {
+    text-align: center !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .bg-form .row {
+    text-align: center;
+  }
+
+  .bg-form .d-flex {
+    justify-content: center !important;
+    margin-top: 15px;
+  }
+
+  .custom-input {
+    max-width: 100%;
+    width: 100%;
+  }
+}
